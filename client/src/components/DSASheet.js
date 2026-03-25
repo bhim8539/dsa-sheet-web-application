@@ -31,19 +31,19 @@ const DSASheet = ({ onLogout }) => {
   };
 
   const fetchTopics = async () => {
-    const res = await axios.get('http://localhost:5000/api/topics');
+    const res = await axios.get('/api/topics');
     setTopics(res.data);
   };
 
   const fetchProgress = async () => {
-    const res = await axios.get('http://localhost:5000/api/progress', authHeaders());
+    const res = await axios.get('/api/progress', authHeaders());
     const progressMap = {};
     res.data.forEach(p => progressMap[p.problemId] = p.completed);
     setProgress(progressMap);
   };
 
   const updateProgress = async (problemId, completed) => {
-    await axios.patch(`http://localhost:5000/api/progress/${problemId}`, { completed }, authHeaders());
+    await axios.patch(`/api/progress/${problemId}`, { completed }, authHeaders());
     setProgress({ ...progress, [problemId]: completed });
   };
 

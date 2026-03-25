@@ -9,7 +9,7 @@ const ProblemList = ({ topic, progress, onUpdateProgress }) => {
   }, [topic]);
 
   const fetchProblems = async () => {
-    const res = await axios.get(`http://localhost:5000/api/problems?topicId=${topic._id}`);
+    const res = await axios.get(`/api/problems?topicId=${topic._id}`);
     setProblems(res.data);
   };
 

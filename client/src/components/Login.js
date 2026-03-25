@@ -12,7 +12,7 @@ const Login = ({ onLogin }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post(`http://localhost:5000/api/auth/${isRegister ? 'register' : 'login'}`, form);
+      const res = await axios.post(`/api/auth/${isRegister ? 'register' : 'login'}`, form);
       const token = res.data?.token;
       if (!token) {
         alert('Authentication failed: no token returned from server');
