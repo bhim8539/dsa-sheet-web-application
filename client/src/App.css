@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #edf2f7;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(35, 49, 69, 0.12);
+  padding: 28px;
+}
+
+.login h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.login input {
+  margin: 10px 0;
+  padding: 14px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  font-size: 16px;
+}
+
+.login button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(120deg, #1e90ff, #007bff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.login button:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.login toggle {
+  margin-top: 12px;
+}
+
+.login .toggle-button {
+  width: 100%;
+  padding: 10px;
+  color: #1e90ff;
+  background: #eaf4ff;
+  border: 1px solid #b0d4ff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dsa-sheet {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(36, 49, 75, 0.08);
+  margin: 20px 0;
+  padding-bottom: 20px;
+}
+
+.dsa-sheet header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(90deg, #4f8aff, #6fb8ff);
+  color: rgb(29, 27, 27);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.dsa-sheet header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.dsa-sheet header button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #007bff;
+  font-weight: 600;
+}
+
+.topic-list,
+.problem-list {
+  padding: 18px 24px;
+}
+
+.topic {
+  cursor: pointer;
+  padding: 14px;
+  border: 1px solid #dce6f5;
+  margin: 12px 0;
+  border-radius: 8px;
+  background: #f9fbff;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.topic:hover {
+  transform: translateY(-2px);
+  border-color: #7db8ff;
+}
+
+.problem {
+  border: 1px solid #dce6f5;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.problem h4 {
+  margin: 8px 0;
+}
+
+.difficulty {
+  padding: 3px 10px;
+  border-radius: 999px;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.easy { background: #2cbf6f; }
+.medium { background: #ff9b2a; }
+.hard { background: #fa5b5b; }
+
+.problem .links a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #277be5;
+  font-weight: 500;
+}
+
+.problem .links a:hover {
+  text-decoration: underline;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+  color: #475569;
+}
+
+.error {
+  color: #d40000;
+}
+
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.login input {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.login button {
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.dsa-sheet header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.topic-list {
+  padding: 20px;
+}
+
+.topic {
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+.problem-list {
+  padding: 20px;
+}
+
+.problem {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.difficulty {
+  padding: 2px 5px;
+  border-radius: 3px;
+  color: white;
+}
+
+.easy { background: green; }
+.medium { background: orange; }
+.hard { background: red; }
+
+.links a {
+  margin-right: 10px;
+}
